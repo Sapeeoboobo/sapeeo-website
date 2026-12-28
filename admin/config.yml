@@ -6,12 +6,6 @@
  },
  "media_folder": "assets/uploads",
  "public_folder": "/assets/uploads",
- "media_library": {
-  "name": "default",
-  "config": {
-   "max_file_size": 10000000
-  }
- },
  "collections": [
   {
    "name": "website",
