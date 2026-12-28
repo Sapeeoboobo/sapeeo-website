@@ -1,0 +1,200 @@
+{
+ "backend": {
+  "name": "github",
+  "repo": "Sapeeoboobo/sapeeo-website",
+  "branch": "main"
+ },
+ "media_folder": "assets/uploads",
+ "public_folder": "/assets/uploads",
+ "media_library": {
+  "name": "default",
+  "config": {
+   "max_file_size": 10000000
+  }
+ },
+ "collections": [
+  {
+   "name": "website",
+   "label": "Website",
+   "files": [
+    {
+     "name": "site",
+     "label": "All website content",
+     "file": "content/site.json",
+     "fields": [
+      {
+       "name": "business",
+       "label": "Business",
+       "widget": "object",
+       "fields": [
+        {
+         "name": "whatsapp",
+         "label": "WhatsApp number (start with 234)",
+         "widget": "string"
+        },
+        {
+         "name": "phone",
+         "label": "Phone",
+         "widget": "string"
+        },
+        {
+         "name": "location",
+         "label": "Location",
+         "widget": "string"
+        },
+        {
+         "name": "hours",
+         "label": "Hours",
+         "widget": "string"
+        }
+       ]
+      },
+      {
+       "name": "hero",
+       "label": "Top section",
+       "widget": "object",
+       "fields": [
+        {
+         "name": "title",
+         "label": "Title",
+         "widget": "string"
+        },
+        {
+         "name": "slogan",
+         "label": "Slogan",
+         "widget": "string"
+        },
+        {
+         "name": "text",
+         "label": "Text",
+         "widget": "text"
+        },
+        {
+         "name": "photo",
+         "label": "Photo",
+         "widget": "image",
+         "required": false
+        }
+       ]
+      },
+      {
+       "name": "about",
+       "label": "About",
+       "widget": "object",
+       "fields": [
+        {
+         "name": "title",
+         "label": "Title",
+         "widget": "string"
+        },
+        {
+         "name": "text",
+         "label": "Text",
+         "widget": "text"
+        },
+        {
+         "name": "photo",
+         "label": "Photo",
+         "widget": "image",
+         "required": false
+        }
+       ]
+      },
+      {
+       "name": "services",
+       "label": "Services",
+       "widget": "list",
+       "fields": [
+        {
+         "name": "name",
+         "label": "Name",
+         "widget": "string"
+        },
+        {
+         "name": "text",
+         "label": "Text",
+         "widget": "string",
+         "required": false
+        },
+        {
+         "name": "photo",
+         "label": "Photo",
+         "widget": "image",
+         "required": false
+        }
+       ],
+       "required": false
+      },
+      {
+       "name": "gallery",
+       "label": "Portfolio photos and videos",
+       "widget": "list",
+       "fields": [
+        {
+         "name": "title",
+         "label": "Title",
+         "widget": "string"
+        },
+        {
+         "name": "file",
+         "label": "Photo (JPG/PNG) or video (MP4), under 10MB",
+         "widget": "file"
+        }
+       ],
+       "required": false
+      },
+      {
+       "name": "reviews",
+       "label": "Client reviews",
+       "widget": "list",
+       "fields": [
+        {
+         "name": "quote",
+         "label": "Quote",
+         "widget": "text"
+        },
+        {
+         "name": "client",
+         "label": "Client",
+         "widget": "string"
+        }
+       ],
+       "required": false
+      },
+      {
+       "name": "social",
+       "label": "Social media links",
+       "widget": "object",
+       "fields": [
+        {
+         "name": "instagram",
+         "label": "Instagram",
+         "widget": "string",
+         "required": false
+        },
+        {
+         "name": "tiktok",
+         "label": "Tiktok",
+         "widget": "string",
+         "required": false
+        },
+        {
+         "name": "facebook",
+         "label": "Facebook",
+         "widget": "string",
+         "required": false
+        },
+        {
+         "name": "telegram",
+         "label": "Telegram",
+         "widget": "string",
+         "required": false
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

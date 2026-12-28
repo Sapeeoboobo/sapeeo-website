@@ -1,0 +1,57 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SAPEEO Beauty Lab | Ilorin</title><meta name="description" content="SAPEEO Beauty Lab, Ilorin, Kwara State. Hair, nails, lashes and more. Home service and walk-in.">
+<style>
+:root{--deep:#2b1208;--brown:#713a20;--gold:#e5b673;--cream:#f8e6cd}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--cream);color:var(--deep);font:15px/1.55 system-ui,Arial,sans-serif}
+h1,h2,h3{font-family:Georgia,serif;line-height:1.1;margin:0 0 14px}h2{font-size:clamp(28px,4vw,40px)}img,video{max-width:100%}a{color:inherit}
+.wrap{max-width:1140px;margin:auto;padding:56px 20px}.two{display:grid;grid-template-columns:1fr 1fr;gap:36px;align-items:center}
+header{position:sticky;top:0;z-index:5;background:#fff8ee}header div{display:flex;justify-content:space-between;align-items:center;padding:8px 20px;max-width:1140px;margin:auto}header img{height:52px}
+nav a{margin-left:18px;text-decoration:none;font-weight:600;font-size:13px}#menu{display:none}
+.dark{background:radial-gradient(circle at 75% 40%,#9a542e,var(--deep) 70%);color:var(--cream)}
+h1{font-size:clamp(46px,8vw,88px)}.slogan{font:italic 21px Georgia;color:var(--gold)}
+.btn{display:inline-block;background:var(--gold);color:var(--deep);border:0;border-radius:30px;padding:13px 24px;font-weight:700;text-decoration:none;cursor:pointer}
+.photo{width:100%;border-radius:180px 180px 14px 14px;aspect-ratio:1;object-fit:cover}
+.empty{display:grid;place-items:center;background:#c99a70;color:var(--deep);text-align:center;font:italic 17px Georgia;padding:12px}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:14px}
+.card{background:var(--brown);color:var(--cream);border-radius:14px;overflow:hidden}.card img,.card video,.card .empty{width:100%;height:190px;object-fit:cover}.card div.t{padding:12px}.card h3{font-size:18px;margin:0}.card p{margin:4px 0 0;font-size:13px}
+form{display:grid;grid-template-columns:1fr 1fr;gap:12px}label{font-size:13px;font-weight:600}input,select,textarea{display:block;width:100%;margin-top:4px;padding:12px;border:0;border-radius:8px;font:inherit;background:#fff;color:#2b1208}.full{grid-column:1/-1}
+footer{background:var(--deep);color:var(--cream);text-align:center;padding:36px 20px}footer a{margin:0 8px;text-transform:capitalize}
+@media(max-width:760px){.two{grid-template-columns:1fr}#menu{display:block}nav{display:none;position:absolute;left:0;right:0;top:100%;background:#fff8ee;padding:8px 20px}nav.open{display:block}nav a{display:block;margin:0;padding:10px 0}form{grid-template-columns:1fr}}
+</style></head><body>
+<header><div><a href="#home"><img src="assets/logo.png" alt="SAPEEO Beauty Lab"></a><button id="menu" aria-label="Menu">☰</button>
+<nav><a href="#home">Home</a><a href="#about">About</a><a href="#services">Services</a><a href="#portfolio">Portfolio</a><a href="#booking">Book</a><a href="#contact">Contact</a></nav></div></header>
+<section id="home" class="dark"><div class="wrap two"><div><h1 id="title">SAPEEO BEAUTY LAB</h1><p class="slogan" id="slogan"></p><p id="htext"></p><a class="btn" href="#booking">Book an appointment</a></div><div id="hphoto"></div></div></section>
+<section id="services"><div class="wrap"><h2>Our services</h2><p>Prices are agreed with you when we discuss your style.</p><div class="cards" id="slist"></div></div></section>
+<section id="about"><div class="wrap two"><div><h2 id="atitle">About us</h2><p id="atext"></p></div><div id="aphoto"></div></div></section>
+<section id="portfolio" class="dark"><div class="wrap"><h2>Our portfolio</h2><div class="cards" id="glist"></div></div></section>
+<section id="reviews" hidden><div class="wrap"><h2>What our clients say</h2><div class="cards" id="rlist"></div></div></section>
+<section id="booking" class="dark"><div class="wrap two"><div><h2>Book your beauty session</h2><p>Send your request on WhatsApp. Your booking is confirmed once we reply.</p></div>
+<form id="form"><label>Full name<input name="Name" required></label><label>Phone number<input name="Phone" type="tel" required></label>
+<label>Service<select name="Service" id="sel" required><option value="">Choose a service</option></select></label><label>Appointment type<select name="Type"><option>Walk-in</option><option>Home service</option></select></label>
+<label>Date<input name="Date" id="date" type="date" required></label><label>Time (9am to 9pm)<input name="Time" type="time" min="09:00" max="21:00" required></label>
+<label class="full">Details<textarea name="Details"></textarea></label><button class="btn full">Send on WhatsApp</button></form></div></section>
+<footer id="contact"><h2>Contact us</h2><p id="info"></p><p><a class="btn" id="wa" href="https://wa.me/2347089720215">Chat on WhatsApp</a></p><p id="social"></p><small>© <span id="year"></span> SAPEEO Beauty Lab</small></footer>
+<script>
+const $=i=>document.getElementById(i);
+const esc=s=>String(s||'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
+const media=(src,alt,cls='')=>!src?`<div class="empty ${cls}">${esc(alt)}<br>photo coming soon</div>`:/\.(mp4|webm|mov)$/i.test(src)?`<video src="${esc(src)}" controls playsinline preload="metadata"></video>`:`<img class="${cls}" src="${esc(src)}" alt="${esc(alt)}">`;
+const card=(src,name,text)=>`<article class="card">${media(src,name)}<div class="t"><h3>${esc(name)}</h3>${text?`<p>${esc(text)}</p>`:''}</div></article>`;
+let number='2347089720215';
+fetch('content/site.json',{cache:'no-cache'}).then(r=>r.json()).then(d=>{
+ const b=d.business,h=d.hero,a=d.about,S=d.services||[],G=d.gallery||[],R=d.reviews||[];
+ number=b.whatsapp.replace(/\D/g,'');$('wa').href='https://wa.me/'+number;
+ $('title').textContent=h.title;$('slogan').textContent=h.slogan;$('htext').textContent=h.text;$('hphoto').innerHTML=media(h.photo,'Main','photo');
+ $('atitle').textContent=a.title;$('atext').textContent=a.text;$('aphoto').innerHTML=media(a.photo,'About us','photo');
+ $('slist').innerHTML=S.map(s=>card(s.photo,s.name,s.text)).join('');
+ $('sel').innerHTML+=S.map(s=>`<option>${esc(s.name)}</option>`).join('')+'<option>Other / more than one</option>';
+ $('glist').innerHTML=G.length?G.map(g=>card(g.file,g.title)).join(''):'<p>Photos and videos of our work are coming soon.</p>';
+ $('reviews').hidden=!R.length;$('rlist').innerHTML=R.map(r=>`<blockquote class="card"><div class="t">“${esc(r.quote)}”<p>${esc(r.client)}</p></div></blockquote>`).join('');
+ $('info').textContent=`${b.phone} | ${b.location} | ${b.hours}`;
+ $('social').innerHTML=Object.entries(d.social||{}).filter(([,u])=>/^https?:/.test(u)).map(([n,u])=>`<a href="${esc(u)}">${n}</a>`).join('');
+});
+$('year').textContent=new Date().getFullYear();
+const t=new Date();$('date').min=new Date(t-t.getTimezoneOffset()*6e4).toISOString().slice(0,10);
+$('menu').onclick=()=>document.querySelector('nav').classList.toggle('open');
+document.querySelector('nav').onclick=e=>e.currentTarget.classList.remove('open');
+$('form').onsubmit=e=>{e.preventDefault();const m='Hello SAPEEO Beauty Lab, I would like to book.\n'+[...new FormData(e.target)].map(([k,v])=>k+': '+v).join('\n');window.open('https://wa.me/'+number+'?text='+encodeURIComponent(m),'_blank','noopener')};
+</script></body></html>
