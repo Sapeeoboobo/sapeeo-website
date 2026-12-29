@@ -93,6 +93,7 @@ footer{background:#210b02;color:#f6e2ca;padding:35px 22px}.footer-inner{max-widt
   <figure><img src="assets/sapeeo-campaign.jpg" alt="SAPEEO Beauty Lab campaign artwork"><figcaption>Our beauty brand</figcaption></figure>
   <div class="placeholder">Your braiding<br>portfolio photo</div><div class="placeholder">Your locs<br>portfolio photo</div><div class="placeholder">Your haircut<br>portfolio photo</div><div class="placeholder">Your nails<br>portfolio photo</div><div class="placeholder">Your lashes<br>portfolio photo</div><div class="placeholder">Your wig revamp<br>portfolio photo</div>
  </div>
+ <p style="text-align:center;margin-top:28px"><a class="btn" href="gallery.html">See more work →</a></p>
 </div></section>
 <section class="booking" id="booking"><div class="booking-wrap">
  <div><div class="eyebrow">Let's make it happen</div><h2>Book your beauty session.</h2><p>Tell us what you have in mind. Complete the form and continue to WhatsApp to send your appointment request directly to our team.</p><p><b>Opening hours</b><br>Monday – Saturday · 9:00 AM – 9:00 PM</p><p><b>Service area</b><br>Ilorin, Kwara State · Home service and walk-in</p></div>
@@ -137,7 +138,7 @@ fetch('content/site.json',{cache:'no-cache'}).then(r=>r.json()).then(d=>{
  q('.service-grid').innerHTML=d.services.map((s,i)=>`<article class="service">${s.photo?med(s.photo,s.name,'width:100%;height:150px;object-fit:cover'):''}<div class="num">${String(i+1).padStart(2,'0')}</div><h3>${esc(s.name)}</h3><p>${esc(s.text)}</p></article>`).join('');
  const g=d.gallery||[];
  if(g.length){const first=q('.gallery figure').outerHTML,left=[...all('.gallery .placeholder')].slice(g.length).map(x=>x.outerHTML).join('');
-  q('.gallery').innerHTML=first+g.map(x=>`<figure>${med(x.file,x.title)}${isVid(x.file)?'':`<figcaption>${esc(x.title)}</figcaption>`}</figure>`).join('')+left;}
+  q('.gallery').innerHTML=first+g.slice(0,6).map(x=>`<figure>${med(x.file,x.title)}${isVid(x.file)?'':`<figcaption>${esc(x.title)}</figcaption>`}</figure>`).join('')+left;}
  const r=d.reviews||[];
  if(r.length){q('.testimonials .section-head').innerHTML='<h2>Client love.</h2>';all('.quote').forEach(x=>x.remove());
   q('.testimonials .section').insertAdjacentHTML('beforeend',r.map(x=>`<div class="quote" style="margin-bottom:12px">“${esc(x.quote)}”<small>— ${esc(x.client)}</small></div>`).join(''));}
@@ -158,4 +159,5 @@ document.getElementById('bookingForm').addEventListener('submit',function(e){
  window.open('https://wa.me/'+(window.wa||'2347089720215')+'?text='+msg,'_blank','noopener');
 });
 </script>
+<script src="lightbox.js"></script>
 </body></html>
