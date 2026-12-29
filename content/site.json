@@ -12,73 +12,21 @@
     "photo": "/assets/sapeeo-campaign.jpg"
   },
   "about": {
-    "title": "About The Brand ",
-    "text": "Look good. Feel great. Be you.\nWe welcome both home-service and walk-in clients in Ilorin, Kwara State. Tell us the look you're going for and we'll help you plan your session.",
-    "photo": "/assets/uploads/annotation-2026-12-28-052357.png"
+    "title": "Beauty is personal. So is our service.",
+    "text": "At SAPEEO BEAUTY LAB, we celebrate individual style through a range of beauty services for everyone. Whether you know exactly what you want or need help bringing your vision to life, we're ready to help.",
+    "photo": ""
   },
   "services": [
-    {
-      "name": "Braiding",
-      "text": "Protective styles and neat patterns.",
-      "photo": ""
-    },
-    {
-      "name": "Locs & relocking",
-      "text": "Loc care and maintenance.",
-      "photo": ""
-    },
-    {
-      "name": "Instant dreadlocks",
-      "text": "Locs in one session.",
-      "photo": ""
-    },
-    {
-      "name": "Haircuts",
-      "text": "Clean cuts, sharp finishes.",
-      "photo": ""
-    },
-    {
-      "name": "Nail fixing",
-      "text": "Sets to suit your style.",
-      "photo": ""
-    },
-    {
-      "name": "Lashes",
-      "text": "Frame your eyes.",
-      "photo": ""
-    },
-    {
-      "name": "Piercing",
-      "text": "Ask about available options.",
-      "photo": ""
-    },
-    {
-      "name": "Hair colour change",
-      "text": "A fresh new shade.",
-      "photo": ""
-    },
-    {
-      "name": "Hair bleaching",
-      "text": "Lift your colour.",
-      "photo": ""
-    },
-    {
-      "name": "Wig revamp",
-      "text": "Bring your wig back to life.",
-      "photo": ""
-    },
-    {
-      "name": "Rough curl installation",
-      "text": "Full, textured curls.",
-      "photo": ""
-    }
+    {"name": "Braiding", "text": "Protective styles, neat patterns and custom looks.", "photo": ""},
+    {"name": "Locs & Relocking", "text": "Loc maintenance, relocking and instant dread styles.", "photo": ""},
+    {"name": "Haircuts", "text": "Clean cuts, sharp fades and finishes for every style.", "photo": ""},
+    {"name": "Nail Fixing", "text": "Beautiful nail sets and finishing touches.", "photo": ""},
+    {"name": "Lashes", "text": "Enhance your look with lash services.", "photo": ""},
+    {"name": "Piercing", "text": "Ask us about available piercing services.", "photo": ""},
+    {"name": "Colour, Bleaching & Wig Revamp", "text": "Hair colour changes, bleaching and wig refresh services.", "photo": ""},
+    {"name": "More beauty work", "text": "Rough curl installation and other requests.", "photo": ""}
   ],
   "gallery": [],
   "reviews": [],
-  "social": {
-    "instagram": "",
-    "tiktok": "",
-    "facebook": "",
-    "telegram": ""
-  }
+  "social": {"instagram": "", "tiktok": "", "facebook": "", "telegram": ""}
 }
