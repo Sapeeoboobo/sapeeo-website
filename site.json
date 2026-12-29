@@ -1,0 +1,69 @@
+{
+  "business": {
+    "whatsapp": "2347089720215",
+    "phone": "0708 972 0215",
+    "location": "Ilorin, Kwara State",
+    "hours": "Monday – Saturday, 9:00 AM – 9:00 PM"
+  },
+  "hero": {
+    "title": "SAPEEO BEAUTY LAB",
+    "slogan": "No matter the vision, we've got you covered.",
+    "text": "Your beauty destination for hair, nails, lashes and more. Express your style with a look that feels completely yours.",
+    "photo": "/assets/sapeeo-campaign.jpg"
+  },
+  "about": {
+    "title": "Beauty is personal. So is our service.",
+    "text": "At SAPEEO BEAUTY LAB, we celebrate individual style through a range of beauty services for everyone. Whether you know exactly what you want or need help bringing your vision to life, we're ready to help.",
+    "photo": ""
+  },
+  "services": [
+    {
+      "name": "Braiding",
+      "text": "Protective styles, neat patterns and custom looks.",
+      "photo": ""
+    },
+    {
+      "name": "Locs & Relocking",
+      "text": "Loc maintenance, relocking and instant dread styles.",
+      "photo": ""
+    },
+    {
+      "name": "Haircuts",
+      "text": "Clean cuts, sharp fades and finishes for every style.",
+      "photo": ""
+    },
+    {
+      "name": "Nail Fixing",
+      "text": "Beautiful nail sets and finishing touches.",
+      "photo": ""
+    },
+    {
+      "name": "Lashes",
+      "text": "Enhance your look with lash services.",
+      "photo": ""
+    },
+    {
+      "name": "Piercing",
+      "text": "Ask us about available piercing services.",
+      "photo": ""
+    },
+    {
+      "name": "Colour, Bleaching & Wig Revamp",
+      "text": "Hair colour changes, bleaching and wig refresh services.",
+      "photo": ""
+    },
+    {
+      "name": "More beauty work",
+      "text": "Rough curl installation and other requests.",
+      "photo": ""
+    }
+  ],
+  "gallery": [],
+  "reviews": [],
+  "social": {
+    "instagram": "",
+    "tiktok": "",
+    "facebook": "",
+    "telegram": ""
+  }
+}

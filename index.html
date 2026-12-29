@@ -1,57 +1,155 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>SAPEEO Beauty Lab | Ilorin</title><meta name="description" content="SAPEEO Beauty Lab, Ilorin, Kwara State. Hair, nails, lashes and more. Home service and walk-in.">
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="SAPEEO BEAUTY LAB — professional beauty services in Ilorin, Kwara State. Home service and walk-in appointments available.">
+<meta name="theme-color" content="#54250f">
+<title>SAPEEO BEAUTY LAB | Beauty, Your Way</title>
 <style>
-:root{--deep:#2b1208;--brown:#713a20;--gold:#e5b673;--cream:#f8e6cd}
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--cream);color:var(--deep);font:15px/1.55 system-ui,Arial,sans-serif}
-h1,h2,h3{font-family:Georgia,serif;line-height:1.1;margin:0 0 14px}h2{font-size:clamp(28px,4vw,40px)}img,video{max-width:100%}a{color:inherit}
-.wrap{max-width:1140px;margin:auto;padding:56px 20px}.two{display:grid;grid-template-columns:1fr 1fr;gap:36px;align-items:center}
-header{position:sticky;top:0;z-index:5;background:#fff8ee}header div{display:flex;justify-content:space-between;align-items:center;padding:8px 20px;max-width:1140px;margin:auto}header img{height:52px}
-nav a{margin-left:18px;text-decoration:none;font-weight:600;font-size:13px}#menu{display:none}
-.dark{background:radial-gradient(circle at 75% 40%,#9a542e,var(--deep) 70%);color:var(--cream)}
-h1{font-size:clamp(46px,8vw,88px)}.slogan{font:italic 21px Georgia;color:var(--gold)}
-.btn{display:inline-block;background:var(--gold);color:var(--deep);border:0;border-radius:30px;padding:13px 24px;font-weight:700;text-decoration:none;cursor:pointer}
-.photo{width:100%;border-radius:180px 180px 14px 14px;aspect-ratio:1;object-fit:cover}
-.empty{display:grid;place-items:center;background:#c99a70;color:var(--deep);text-align:center;font:italic 17px Georgia;padding:12px}
-.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:14px}
-.card{background:var(--brown);color:var(--cream);border-radius:14px;overflow:hidden}.card img,.card video,.card .empty{width:100%;height:190px;object-fit:cover}.card div.t{padding:12px}.card h3{font-size:18px;margin:0}.card p{margin:4px 0 0;font-size:13px}
-form{display:grid;grid-template-columns:1fr 1fr;gap:12px}label{font-size:13px;font-weight:600}input,select,textarea{display:block;width:100%;margin-top:4px;padding:12px;border:0;border-radius:8px;font:inherit;background:#fff;color:#2b1208}.full{grid-column:1/-1}
-footer{background:var(--deep);color:var(--cream);text-align:center;padding:36px 20px}footer a{margin:0 8px;text-transform:capitalize}
-@media(max-width:760px){.two{grid-template-columns:1fr}#menu{display:block}nav{display:none;position:absolute;left:0;right:0;top:100%;background:#fff8ee;padding:8px 20px}nav.open{display:block}nav a{display:block;margin:0;padding:10px 0}form{grid-template-columns:1fr}}
-</style></head><body>
-<header><div><a href="#home"><img src="assets/logo.png" alt="SAPEEO Beauty Lab"></a><button id="menu" aria-label="Menu">☰</button>
-<nav><a href="#home">Home</a><a href="#about">About</a><a href="#services">Services</a><a href="#portfolio">Portfolio</a><a href="#booking">Book</a><a href="#contact">Contact</a></nav></div></header>
-<section id="home" class="dark"><div class="wrap two"><div><h1 id="title">SAPEEO BEAUTY LAB</h1><p class="slogan" id="slogan"></p><p id="htext"></p><a class="btn" href="#booking">Book an appointment</a></div><div id="hphoto"></div></div></section>
-<section id="services"><div class="wrap"><h2>Our services</h2><p>Prices are agreed with you when we discuss your style.</p><div class="cards" id="slist"></div></div></section>
-<section id="about"><div class="wrap two"><div><h2 id="atitle">About us</h2><p id="atext"></p></div><div id="aphoto"></div></div></section>
-<section id="portfolio" class="dark"><div class="wrap"><h2>Our portfolio</h2><div class="cards" id="glist"></div></div></section>
-<section id="reviews" hidden><div class="wrap"><h2>What our clients say</h2><div class="cards" id="rlist"></div></div></section>
-<section id="booking" class="dark"><div class="wrap two"><div><h2>Book your beauty session</h2><p>Send your request on WhatsApp. Your booking is confirmed once we reply.</p></div>
-<form id="form"><label>Full name<input name="Name" required></label><label>Phone number<input name="Phone" type="tel" required></label>
-<label>Service<select name="Service" id="sel" required><option value="">Choose a service</option></select></label><label>Appointment type<select name="Type"><option>Walk-in</option><option>Home service</option></select></label>
-<label>Date<input name="Date" id="date" type="date" required></label><label>Time (9am to 9pm)<input name="Time" type="time" min="09:00" max="21:00" required></label>
-<label class="full">Details<textarea name="Details"></textarea></label><button class="btn full">Send on WhatsApp</button></form></div></section>
-<footer id="contact"><h2>Contact us</h2><p id="info"></p><p><a class="btn" id="wa" href="https://wa.me/2347089720215">Chat on WhatsApp</a></p><p id="social"></p><small>© <span id="year"></span> SAPEEO Beauty Lab</small></footer>
+:root{--espresso:#3B1D10;--brown:#713A20;--cocoa:#9A542E;--caramel:#B87543;--champagne:#D9B184;--cream:#F4E2C7;--paper:#F8EEDC;--ink:#3B2116;--muted:#765743}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:Arial,Helvetica,sans-serif;line-height:1.55}
+a{color:inherit;text-decoration:none}.serif{font-family:Georgia,'Times New Roman',serif}
+header{position:sticky;top:0;z-index:10;background:rgba(50,20,8,.96);color:var(--cream);border-bottom:1px solid rgba(233,193,141,.35)}
+.nav{max-width:1180px;margin:auto;padding:14px 22px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.brand{display:flex;align-items:center;gap:11px}.brand-mark{width:42px;height:42px;border:1px solid var(--champagne);border-radius:50%;display:grid;place-items:center;color:var(--champagne);font-family:Georgia;font-size:23px}.brand strong{display:block;font-family:Georgia,serif;font-size:21px;letter-spacing:2px;color:var(--champagne);line-height:1}.brand small{font-size:9px;letter-spacing:4px}
+nav{display:flex;align-items:center;gap:22px;font-size:12px}nav a:hover{color:var(--champagne)}.nav-cta,.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:12px 18px;border-radius:30px;background:var(--champagne);color:var(--espresso);font-weight:700;font-size:13px;border:0;cursor:pointer}
+.menu{display:none;background:none;color:var(--cream);border:1px solid #a87952;border-radius:8px;padding:8px}
+.hero{background:radial-gradient(circle at 72% 38%,#B87543 0,#713A20 45%,#3B1D10 100%);color:var(--cream);overflow:hidden}
+.hero-inner{max-width:1180px;margin:auto;min-height:590px;padding:75px 22px 60px;display:grid;grid-template-columns:1fr .95fr;align-items:center;gap:28px}
+.eyebrow{color:var(--champagne);text-transform:uppercase;letter-spacing:4px;font-size:11px;font-weight:bold}
+.hero h1{font:clamp(54px,8vw,100px)/.9 Georgia,serif;letter-spacing:-4px;margin:18px 0 12px;color:#fff1dd}
+.hero h1 span{display:block;font:italic clamp(27px,4vw,43px)/1.2 Georgia,serif;color:var(--champagne);letter-spacing:0}
+.hero p{max-width:500px;color:#f5dfc5;font-size:16px}.hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin:28px 0}.btn-outline{border:1px solid var(--champagne);color:var(--cream);background:transparent}
+.hero-note{font-size:12px;color:#eac99f;letter-spacing:1px}
+.hero-art{position:relative;min-height:390px;display:grid;place-items:center}
+.hero-art:before{content:"";position:absolute;width:min(390px,85vw);height:min(390px,85vw);border:1px solid rgba(233,193,141,.65);border-radius:48% 52% 45% 55%;transform:rotate(-12deg)}
+.hero-art:after{content:"S";position:absolute;font:300px Georgia,serif;color:rgba(233,193,141,.12);right:0;bottom:-60px}
+.hero-card{position:relative;z-index:1;width:min(340px,85%);padding:12px;background:#f6dfc2;transform:rotate(3deg);box-shadow:0 28px 70px #16080088}
+.hero-card img{display:block;width:100%;height:350px;object-fit:cover;object-position:center}
+.hero-stamp{position:absolute;z-index:2;bottom:10px;left:0;background:var(--champagne);color:var(--espresso);padding:14px 19px;font:italic 18px Georgia;transform:rotate(-5deg)}
+.trust{background:var(--cream);border-bottom:1px solid #e5c7a4}.trust-inner{max-width:1180px;margin:auto;padding:18px 22px;display:flex;justify-content:space-around;gap:18px;flex-wrap:wrap;color:var(--brown);font-size:12px;font-weight:bold;letter-spacing:.5px}
+section{scroll-margin-top:78px}.section{max-width:1180px;margin:auto;padding:82px 22px}.section-head{display:flex;justify-content:space-between;align-items:end;gap:20px;margin-bottom:32px}.section-head h2{font:clamp(34px,5vw,55px)/1 Georgia,serif;margin:9px 0;color:var(--brown)}.section-head p{max-width:400px;color:var(--muted);margin:0}
+.services{background:#f7e7d2}.service-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:13px}.service{background:#fffaf4;border:1px solid #ead2b8;padding:23px 18px;min-height:145px;transition:.2s}.service:hover{transform:translateY(-4px);box-shadow:0 12px 24px #54250f12}.service .num{font:italic 25px Georgia;color:var(--caramel)}.service h3{font:22px Georgia;margin:12px 0 6px;color:var(--brown)}.service p{font-size:12px;color:var(--muted);margin:0}
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:55px;align-items:center}.about-panel{background:var(--brown);color:var(--cream);padding:42px;position:relative}.about-panel:before{content:"";position:absolute;inset:12px;border:1px solid #c9955e;pointer-events:none}.about-panel h2{font:clamp(35px,5vw,55px)/1 Georgia;margin:0 0 18px;color:var(--champagne)}.about-panel p{position:relative;z-index:1}.about-copy h2{font:clamp(35px,5vw,50px)/1 Georgia;color:var(--brown);margin:10px 0 18px}.about-copy p{color:var(--muted)}.pill{display:inline-block;border:1px solid #c89b6d;border-radius:30px;padding:8px 13px;margin:5px 5px 0 0;font-size:11px;color:var(--brown)}
+.portfolio{background:#321408;color:var(--cream)}.portfolio .section-head h2{color:var(--cream)}.portfolio .section-head p{color:#e4c7a8}.gallery{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:180px;gap:12px}.gallery figure{margin:0;background:#754127;position:relative;overflow:hidden}.gallery figure:first-child{grid-row:span 2}.gallery figure img{width:100%;height:100%;object-fit:cover;opacity:.88;transition:.4s}.gallery figure:hover img{transform:scale(1.05);opacity:1}.gallery figcaption{position:absolute;bottom:0;left:0;right:0;padding:25px 12px 12px;background:linear-gradient(transparent,#1b0900cc);font:18px Georgia}.gallery .placeholder{display:grid;place-items:center;text-align:center;padding:15px;color:#f4d8b5;border:1px dashed #c89563;font:italic 17px Georgia}
+.booking{background:linear-gradient(120deg,#4a1f0d,#2b1005);color:var(--cream)}.booking-wrap{max-width:1050px;margin:auto;padding:75px 22px;display:grid;grid-template-columns:.75fr 1.25fr;gap:40px;align-items:center}.booking h2{font:clamp(38px,5vw,58px)/.98 Georgia;color:var(--champagne);margin:10px 0 18px}.booking p{color:#f1d8bc}.form-card{background:#fff4e5;color:var(--ink);padding:28px;display:grid;grid-template-columns:1fr 1fr;gap:14px}.field{display:flex;flex-direction:column;gap:6px}.field.full{grid-column:1/-1}.field label{font-size:11px;font-weight:bold;color:var(--brown)}input,select,textarea{width:100%;padding:13px;border:1px solid #ddc3a5;background:white;border-radius:4px;color:var(--ink);font:14px Arial}textarea{min-height:80px;resize:vertical}.form-card button{grid-column:1/-1;background:var(--brown);color:white;padding:15px;border:0;border-radius:3px;font-weight:bold;cursor:pointer}.form-note{grid-column:1/-1;font-size:11px;color:#6b4a35;margin:0}
+.testimonials{background:var(--cream)}.quote{background:#fffaf3;border-left:3px solid var(--caramel);padding:24px;font:italic 19px Georgia;color:var(--brown);max-width:700px}.quote small{display:block;margin-top:12px;font:11px Arial;color:var(--muted)}
+.contact-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.contact-card{padding:22px;border:1px solid #e5cbb0;background:#fffaf3}.contact-card b{display:block;color:var(--brown);font:20px Georgia;margin-bottom:7px}.contact-card span{font-size:13px;color:var(--muted)}
+footer{background:#210b02;color:#f6e2ca;padding:35px 22px}.footer-inner{max-width:1180px;margin:auto;display:flex;justify-content:space-between;gap:25px;flex-wrap:wrap;align-items:center}.footer-brand{font:25px Georgia;color:var(--champagne);letter-spacing:2px}.footer-inner small{color:#d3b18b}
+.float-wa{position:fixed;right:20px;bottom:20px;z-index:12;background:#168b50;color:white;border-radius:40px;padding:13px 18px;font-size:13px;font-weight:bold;box-shadow:0 8px 25px #0004}
+@media(max-width:850px){nav{display:none;position:absolute;top:68px;left:0;right:0;background:#321408;padding:20px;flex-direction:column;align-items:flex-start}nav.open{display:flex}.menu{display:block}.nav-cta{display:none}.hero-inner{grid-template-columns:1fr;padding-top:55px}.hero-art{min-height:350px}.service-grid{grid-template-columns:repeat(2,1fr)}.about-grid,.booking-wrap{grid-template-columns:1fr}.gallery{grid-template-columns:repeat(2,1fr);grid-auto-rows:160px}.gallery figure:first-child{grid-row:span 1}.contact-grid{grid-template-columns:1fr}}
+@media(max-width:480px){.hero h1{letter-spacing:-2px}.section{padding:58px 18px}.section-head{display:block}.service-grid{gap:9px}.service{padding:17px 13px}.service h3{font-size:19px}.form-card{grid-template-columns:1fr;padding:19px}.field.full,.form-card button,.form-note{grid-column:1}.gallery{grid-auto-rows:135px}.hero-card img{height:300px}}
+</style>
+</head>
+<body>
+<header>
+ <div class="nav">
+  <a class="brand" href="#home"><img src="assets/logo.png" alt="SAPEEO BEAUTY LAB logo" style="width:180px;height:54px;object-fit:contain;background:#fff;border-radius:2px;padding:3px"></a>
+  <button class="menu" onclick="document.querySelector('nav').classList.toggle('open')" aria-label="Toggle menu">☰</button>
+  <nav>
+   <a href="#home">Home</a><a href="#about">About</a><a href="#services">Services</a><a href="#portfolio">Portfolio</a><a href="#booking">Book a session</a><a href="#contact">Contact</a>
+  </nav>
+  <a class="nav-cta" href="https://wa.me/2347089720215">Chat on WhatsApp ↗</a>
+ </div>
+</header>
+<main>
+<section class="hero" id="home">
+ <div class="hero-inner">
+  <div>
+   <div class="eyebrow">Beauty, with intention</div>
+   <h1><span>Welcome to</span>SAPEEO<br>BEAUTY LAB</h1>
+   <p><b>No matter the vision, we've got you covered.</b><br>Your beauty destination for hair, nails, lashes and more. Express your style with a look that feels completely yours.</p>
+   <div class="hero-actions"><a class="btn" href="#booking">Book an appointment →</a><a class="btn btn-outline" href="#portfolio">Explore our work</a></div>
+   <div class="hero-note">UNISEX BEAUTY · HOME SERVICE · WALK-IN</div>
+  </div>
+  <div class="hero-art">
+   <div class="hero-card"><img src="assets/sapeeo-campaign.jpg" alt="SAPEEO Beauty Lab Have a Productive Week campaign artwork"></div>
+   <div class="hero-stamp">No matter the vision.</div>
+  </div>
+ </div>
+</section>
+<div class="trust"><div class="trust-inner"><span>✦ UNISEX BEAUTY SERVICES</span><span>✦ HOME SERVICE AVAILABLE</span><span>✦ WALK-IN CLIENTS WELCOME</span></div></div>
+<section class="services" id="services"><div class="section">
+ <div class="section-head"><div><div class="eyebrow">What we do</div><h2 class="serif">The beauty menu</h2></div><p>From a fresh cut to a complete style refresh, explore services designed to help you show up feeling confident.</p></div>
+ <div class="service-grid">
+  <article class="service"><div class="num">01</div><h3>Braiding</h3><p>Protective styles, neat patterns and custom looks.</p></article>
+  <article class="service"><div class="num">02</div><h3>Locs & Relocking</h3><p>Loc maintenance, relocking and instant dread styles.</p></article>
+  <article class="service"><div class="num">03</div><h3>Haircuts</h3><p>Clean cuts and sharp finishes for every style.</p></article>
+  <article class="service"><div class="num">04</div><h3>Nail Fixing</h3><p>Beautiful nail sets and finishing touches.</p></article>
+  <article class="service"><div class="num">05</div><h3>Lashes</h3><p>Enhance your look with lash services.</p></article>
+  <article class="service"><div class="num">06</div><h3>Piercing</h3><p>Ask us about available piercing services.</p></article>
+  <article class="service"><div class="num">07</div><h3>Colour & Wig Revamp</h3><p>Hair colour changes and wig refresh services.</p></article>
+  <article class="service"><div class="num">08</div><h3>More beauty work</h3><p>Rough curl installation and other requests.</p></article>
+ </div>
+</div></section>
+<section id="about"><div class="section about-grid">
+ <div class="about-panel"><div class="eyebrow">The SAPEEO touch</div><h2>Beauty is personal. So is our service.</h2><p>At SAPEEO BEAUTY LAB, we celebrate individual style through a range of beauty services for everyone. Whether you know exactly what you want or need help bringing your vision to life, we're ready to help.</p><p><i>No matter the vision, we've got you covered.</i></p></div>
+ <div class="about-copy"><div class="eyebrow">About the brand</div><h2>Look good. Feel great. Be you.</h2><p>We welcome both home-service and walk-in clients in Ilorin, Kwara State. Tell us the look you're going for and we'll help you plan your session.</p><span class="pill">Unisex services</span><span class="pill">Home service</span><span class="pill">Walk-in clients</span><span class="pill">Appointment-led</span></div>
+</div></section>
+<section class="portfolio" id="portfolio"><div class="section">
+ <div class="section-head"><div><div class="eyebrow">A little inspiration</div><h2 class="serif">Made at our Beauty Lab</h2></div></div>
+ <div class="gallery">
+  <figure><img src="assets/sapeeo-campaign.jpg" alt="SAPEEO Beauty Lab campaign artwork"><figcaption>Our beauty brand</figcaption></figure>
+  <div class="placeholder">Your braiding<br>portfolio photo</div><div class="placeholder">Your locs<br>portfolio photo</div><div class="placeholder">Your haircut<br>portfolio photo</div><div class="placeholder">Your nails<br>portfolio photo</div><div class="placeholder">Your lashes<br>portfolio photo</div><div class="placeholder">Your wig revamp<br>portfolio photo</div>
+ </div>
+</div></section>
+<section class="booking" id="booking"><div class="booking-wrap">
+ <div><div class="eyebrow">Let's make it happen</div><h2>Book your beauty session.</h2><p>Tell us what you have in mind. Complete the form and continue to WhatsApp to send your appointment request directly to our team.</p><p><b>Opening hours</b><br>Monday – Saturday · 9:00 AM – 9:00 PM</p><p><b>Service area</b><br>Ilorin, Kwara State · Home service and walk-in</p></div>
+ <form class="form-card" id="bookingForm">
+  <div class="field"><label for="name">Your full name *</label><input id="name" required placeholder="Enter your name"></div>
+  <div class="field"><label for="phone">Your phone number *</label><input id="phone" required type="tel" placeholder="080..."></div>
+  <div class="field"><label for="service">Service required *</label><select id="service" required><option value="">Choose a service</option><option>Braiding</option><option>Locs / Relocking</option><option>Instant dreadlocks</option><option>Haircut</option><option>Nail fixing</option><option>Lashes</option><option>Piercing</option><option>Hair colour change</option><option>Wig revamp</option><option>Rough curl installation</option><option>Other / Multiple services</option></select></div>
+  <div class="field"><label for="date">Preferred date *</label><input id="date" required type="date"></div>
+  <div class="field"><label for="type">Appointment type *</label><select id="type" required><option value="">Choose one</option><option>Home service</option><option>Walk-in</option></select></div>
+  <div class="field"><label for="time">Preferred time</label><select id="time"><option value="">Choose a time</option><option>9:00 AM – 11:00 AM</option><option>11:00 AM – 1:00 PM</option><option>1:00 PM – 3:00 PM</option><option>3:00 PM – 6:00 PM</option><option>6:00 PM – 9:00 PM</option></select></div>
+  <div class="field full"><label for="notes">Additional details (optional)</label><textarea id="notes" placeholder="Describe your preferred style or home-service area"></textarea></div>
+  <button type="submit">Send appointment request on WhatsApp →</button>
+  <p class="form-note">This sends a request, not an automatic confirmation. Your appointment is confirmed after SAPEEO BEAUTY LAB replies.</p>
+ </form>
+</div></section>
+<section class="testimonials"><div class="section"><div class="eyebrow">Kind words matter</div><div class="section-head"><h2>Client love, coming soon.</h2><p>Add genuine customer feedback here once you have permission to publish it.</p></div><div class="quote">“Your next favourite look could start with one conversation.”<small>— SAPEEO BEAUTY LAB</small></div></div></section>
+<section id="contact"><div class="section"><div class="eyebrow">Get in touch</div><div class="section-head"><h2>Let's talk beauty.</h2><p>Have a question or want a price estimate? Message us directly.</p></div><div class="contact-grid">
+ <div class="contact-card"><b>WhatsApp & phone</b><span>0708 972 0215</span><br><a class="pill" href="https://wa.me/2347089720215">Start a WhatsApp chat ↗</a></div>
+ <div class="contact-card"><b>Find us</b><span>Ilorin, Kwara State, Nigeria<br>Home service and walk-in clients</span></div>
+ <div class="contact-card"><b>Opening hours</b><span>Monday – Saturday<br>9:00 AM – 9:00 PM</span></div>
+ </div></div></section>
+</main>
+<footer><div class="footer-inner"><div><div class="footer-brand">SAPEEO BEAUTY LAB</div><small>No matter the vision, we've got you covered.</small></div><small>© <span id="year"></span> SAPEEO BEAUTY LAB · Ilorin, Nigeria</small></div></footer>
+<a class="float-wa" href="https://wa.me/2347089720215" aria-label="Chat with SAPEEO Beauty Lab on WhatsApp">☏ Chat on WhatsApp</a>
 <script>
-const $=i=>document.getElementById(i);
+const q=s=>document.querySelector(s),all=s=>document.querySelectorAll(s);
 const esc=s=>String(s||'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
-const media=(src,alt,cls='')=>!src?`<div class="empty ${cls}">${esc(alt)}<br>photo coming soon</div>`:/\.(mp4|webm|mov)$/i.test(src)?`<video src="${esc(src)}" controls playsinline preload="metadata"></video>`:`<img class="${cls}" src="${esc(src)}" alt="${esc(alt)}">`;
-const card=(src,name,text)=>`<article class="card">${media(src,name)}<div class="t"><h3>${esc(name)}</h3>${text?`<p>${esc(text)}</p>`:''}</div></article>`;
-let number='2347089720215';
+const isVid=u=>/\.(mp4|webm|mov)$/i.test(u);
+const med=(u,a,st='')=>isVid(u)?`<video src="${esc(u)}" controls playsinline preload="metadata" style="width:100%;height:100%;object-fit:cover;${st}"></video>`:`<img src="${esc(u)}" alt="${esc(a)}" style="${st}">`;
 fetch('content/site.json',{cache:'no-cache'}).then(r=>r.json()).then(d=>{
- const b=d.business,h=d.hero,a=d.about,S=d.services||[],G=d.gallery||[],R=d.reviews||[];
- number=b.whatsapp.replace(/\D/g,'');$('wa').href='https://wa.me/'+number;
- $('title').textContent=h.title;$('slogan').textContent=h.slogan;$('htext').textContent=h.text;$('hphoto').innerHTML=media(h.photo,'Main','photo');
- $('atitle').textContent=a.title;$('atext').textContent=a.text;$('aphoto').innerHTML=media(a.photo,'About us','photo');
- $('slist').innerHTML=S.map(s=>card(s.photo,s.name,s.text)).join('');
- $('sel').innerHTML+=S.map(s=>`<option>${esc(s.name)}</option>`).join('')+'<option>Other / more than one</option>';
- $('glist').innerHTML=G.length?G.map(g=>card(g.file,g.title)).join(''):'<p>Photos and videos of our work are coming soon.</p>';
- $('reviews').hidden=!R.length;$('rlist').innerHTML=R.map(r=>`<blockquote class="card"><div class="t">“${esc(r.quote)}”<p>${esc(r.client)}</p></div></blockquote>`).join('');
- $('info').textContent=`${b.phone} | ${b.location} | ${b.hours}`;
- $('social').innerHTML=Object.entries(d.social||{}).filter(([,u])=>/^https?:/.test(u)).map(([n,u])=>`<a href="${esc(u)}">${n}</a>`).join('');
+ const b=d.business,n=b.whatsapp.replace(/\D/g,'');
+ q('.hero h1').innerHTML='<span>Welcome to</span>'+esc(d.hero.title).replace(' ','<br>');
+ q('.hero p').innerHTML=`<b>${esc(d.hero.slogan)}</b><br>${esc(d.hero.text)}`;
+ if(d.hero.photo)q('.hero-card img').src=d.hero.photo;
+ q('.about-panel h2').textContent=d.about.title;q('.about-panel p').textContent=d.about.text;
+ if(d.about.photo)q('.about-panel').insertAdjacentHTML('beforeend',med(d.about.photo,'About us','width:100%;position:relative'));
+ q('.service-grid').innerHTML=d.services.map((s,i)=>`<article class="service">${s.photo?med(s.photo,s.name,'width:100%;height:150px;object-fit:cover'):''}<div class="num">${String(i+1).padStart(2,'0')}</div><h3>${esc(s.name)}</h3><p>${esc(s.text)}</p></article>`).join('');
+ const g=d.gallery||[];
+ if(g.length){const first=q('.gallery figure').outerHTML,left=[...all('.gallery .placeholder')].slice(g.length).map(x=>x.outerHTML).join('');
+  q('.gallery').innerHTML=first+g.map(x=>`<figure>${med(x.file,x.title)}${isVid(x.file)?'':`<figcaption>${esc(x.title)}</figcaption>`}</figure>`).join('')+left;}
+ const r=d.reviews||[];
+ if(r.length){q('.testimonials .section-head').innerHTML='<h2>Client love.</h2>';all('.quote').forEach(x=>x.remove());
+  q('.testimonials .section').insertAdjacentHTML('beforeend',r.map(x=>`<div class="quote" style="margin-bottom:12px">“${esc(x.quote)}”<small>— ${esc(x.client)}</small></div>`).join(''));}
+ const info=all('.booking p');info[1].innerHTML=`<b>Opening hours</b><br>${esc(b.hours)}`;info[2].innerHTML=`<b>Service area</b><br>${esc(b.location)} · Home service and walk-in`;
+ const c=all('.contact-card span');c[0].textContent=b.phone;c[1].innerHTML=esc(b.location)+'<br>Home service and walk-in clients';c[2].textContent=b.hours;
+ all('a[href^="https://wa.me/"]').forEach(a=>a.href='https://wa.me/'+n);
+ window.wa=n;
+ q('.footer-inner > div').insertAdjacentHTML('beforeend','<div>'+Object.entries(d.social||{}).filter(([,u])=>/^https?:/.test(u)).map(([k,u])=>`<a class="pill" style="color:#f6e2ca" href="${esc(u)}">${k}</a>`).join('')+'</div>');
 });
-$('year').textContent=new Date().getFullYear();
-const t=new Date();$('date').min=new Date(t-t.getTimezoneOffset()*6e4).toISOString().slice(0,10);
-$('menu').onclick=()=>document.querySelector('nav').classList.toggle('open');
-document.querySelector('nav').onclick=e=>e.currentTarget.classList.remove('open');
-$('form').onsubmit=e=>{e.preventDefault();const m='Hello SAPEEO Beauty Lab, I would like to book.\n'+[...new FormData(e.target)].map(([k,v])=>k+': '+v).join('\n');window.open('https://wa.me/'+number+'?text='+encodeURIComponent(m),'_blank','noopener')};
-</script></body></html>
+all('nav a').forEach(a=>a.onclick=()=>q('nav').classList.remove('open'));
+document.getElementById('year').textContent=new Date().getFullYear();
+const dateInput=document.getElementById('date'); const today=new Date(); dateInput.min=new Date(today.getTime()-today.getTimezoneOffset()*60000).toISOString().split('T')[0];
+document.getElementById('bookingForm').addEventListener('submit',function(e){
+ e.preventDefault();
+ const v=id=>document.getElementById(id).value.trim();
+ const msg=`Hello SAPEEO BEAUTY LAB, I would like to request an appointment.%0A%0AName: ${encodeURIComponent(v('name'))}%0APhone: ${encodeURIComponent(v('phone'))}%0AService: ${encodeURIComponent(v('service'))}%0APreferred date: ${encodeURIComponent(v('date'))}%0AAppointment type: ${encodeURIComponent(v('type'))}%0APreferred time: ${encodeURIComponent(v('time')||'Flexible')}%0AAdditional details: ${encodeURIComponent(v('notes')||'None')}%0A%0AKindly let me know if this time is available and confirm the booking.`;
+ window.open('https://wa.me/'+(window.wa||'2347089720215')+'?text='+msg,'_blank','noopener');
+});
+</script>
+</body></html>
