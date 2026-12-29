@@ -1,0 +1,67 @@
+{
+  "menu": {
+    "link1": "Home",
+    "link2": "About",
+    "link3": "Services",
+    "link4": "Portfolio",
+    "link5": "Book a session",
+    "link6": "Contact",
+    "button": "Chat on WhatsApp ↗"
+  },
+  "top": {
+    "small": "Beauty, with intention",
+    "welcome": "Welcome to",
+    "button1": "Book an appointment →",
+    "button2": "Explore our work",
+    "note": "UNISEX BEAUTY · HOME SERVICE · WALK-IN",
+    "stamp": "No matter the vision.",
+    "strip1": "✦ UNISEX BEAUTY SERVICES",
+    "strip2": "✦ HOME SERVICE AVAILABLE",
+    "strip3": "✦ WALK-IN CLIENTS WELCOME"
+  },
+  "menu_section": {
+    "small": "What we do",
+    "heading": "The beauty menu",
+    "intro": "From a fresh cut to a complete style refresh, explore services designed to help you show up feeling confident."
+  },
+  "about": {
+    "small": "The SAPEEO touch",
+    "closing": "No matter the vision, we've got you covered.",
+    "small2": "About the brand",
+    "heading": "Look good. Feel great. Be you.",
+    "text": "We welcome both home-service and walk-in clients in Ilorin, Kwara State. Tell us the look you're going for and we'll help you plan your session.",
+    "tag1": "Unisex services",
+    "tag2": "Home service",
+    "tag3": "Walk-in clients",
+    "tag4": "Appointment-led"
+  },
+  "portfolio": {
+    "small": "A little inspiration",
+    "heading": "Made at our Beauty Lab",
+    "caption": "Our beauty brand"
+  },
+  "booking": {
+    "small": "Let's make it happen",
+    "heading": "Book your beauty session.",
+    "intro": "Tell us what you have in mind. Complete the form and continue to WhatsApp to send your appointment request directly to our team.",
+    "button": "Send appointment request on WhatsApp →",
+    "note": "This sends a request, not an automatic confirmation. Your appointment is confirmed after SAPEEO BEAUTY LAB replies."
+  },
+  "reviews": {
+    "small": "Kind words matter",
+    "heading": "Client love, coming soon.",
+    "intro": "Add genuine customer feedback here once you have permission to publish it."
+  },
+  "contact": {
+    "small": "Get in touch",
+    "heading": "Let's talk beauty.",
+    "intro": "Have a question or want a price estimate? Message us directly.",
+    "brand": "SAPEEO BEAUTY LAB",
+    "slogan": "No matter the vision, we've got you covered.",
+    "float": "☏ Chat on WhatsApp"
+  },
+  "pictures": {
+    "logo": "/assets/logo.png",
+    "first": "/assets/sapeeo-campaign.jpg"
+  }
+}
