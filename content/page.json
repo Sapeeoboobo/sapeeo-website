@@ -9,15 +9,15 @@
     "button": "Chat on WhatsApp ↗"
   },
   "top": {
-    "small": "Beauty, with intention",
-    "welcome": "Welcome to",
-    "button1": "Book an appointment →",
     "button2": "Explore our work",
-    "note": "UNISEX BEAUTY · HOME SERVICE · WALK-IN",
+    "welcome": "Welcome to",
     "stamp": "No matter the vision.",
+    "small": "Beauty, with intention",
+    "note": "UNISEX BEAUTY · HOME SERVICE · WALK-IN",
     "strip1": "✦ UNISEX BEAUTY SERVICES",
     "strip2": "✦ HOME SERVICE AVAILABLE",
-    "strip3": "✦ WALK-IN CLIENTS WELCOME"
+    "strip3": "✦ WALK-IN CLIENTS WELCOME",
+    "button1": "Book an appointment →"
   },
   "menu_section": {
     "small": "What we do",
@@ -25,15 +25,15 @@
     "intro": "From a fresh cut to a complete style refresh, explore services designed to help you show up feeling confident."
   },
   "about": {
-    "small": "The SAPEEO touch",
-    "closing": "No matter the vision, we've got you covered.",
-    "small2": "About the brand",
     "heading": "Look good. Feel great. Be you.",
+    "small": "The SAPEEO touch",
+    "small2": "About the brand",
     "text": "We welcome both home-service and walk-in clients in Ilorin, Kwara State. Tell us the look you're going for and we'll help you plan your session.",
+    "closing": "No matter the vision, we've got you covered.",
     "tag1": "Unisex services",
     "tag2": "Home service",
     "tag3": "Walk-in clients",
-    "tag4": "Appointment-led"
+    "tag4": "Appointment"
   },
   "portfolio": {
     "small": "A little inspiration",
@@ -50,7 +50,7 @@
   "reviews": {
     "small": "Kind words matter",
     "heading": "Client love, coming soon.",
-    "intro": "Add genuine customer feedback here once you have permission to publish it."
+    "intro": ""
   },
   "contact": {
     "small": "Get in touch",
