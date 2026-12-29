@@ -17,16 +17,74 @@
     "photo": ""
   },
   "services": [
-    {"name": "Braiding", "text": "Protective styles, neat patterns and custom looks.", "photo": ""},
-    {"name": "Locs & Relocking", "text": "Loc maintenance, relocking and instant dread styles.", "photo": ""},
-    {"name": "Haircuts", "text": "Clean cuts, sharp fades and finishes for every style.", "photo": ""},
-    {"name": "Nail Fixing", "text": "Beautiful nail sets and finishing touches.", "photo": ""},
-    {"name": "Lashes", "text": "Enhance your look with lash services.", "photo": ""},
-    {"name": "Piercing", "text": "Ask us about available piercing services.", "photo": ""},
-    {"name": "Colour, Bleaching & Wig Revamp", "text": "Hair colour changes, bleaching and wig refresh services.", "photo": ""},
-    {"name": "More beauty work", "text": "Rough curl installation and other requests.", "photo": ""}
+    {
+      "name": "Braiding",
+      "text": "Protective styles, neat patterns and custom looks.",
+      "photo": ""
+    },
+    {
+      "name": "Locs & Relocking",
+      "text": "Loc maintenance, relocking and instant dread styles.",
+      "photo": ""
+    },
+    {
+      "name": "Haircuts",
+      "text": "Clean cuts, sharp fades and finishes for every style.",
+      "photo": ""
+    },
+    {
+      "name": "Nail Fixing",
+      "text": "Beautiful nail sets and finishing touches.",
+      "photo": ""
+    },
+    {
+      "name": "Lashes",
+      "text": "Enhance your look with lash services.",
+      "photo": ""
+    },
+    {
+      "name": "Piercing",
+      "text": "Ask us about available piercing services.",
+      "photo": ""
+    },
+    {
+      "name": "Colour, Bleaching & Wig Revamp",
+      "text": "Hair colour changes, bleaching and wig refresh services.",
+      "photo": ""
+    },
+    {
+      "name": "More beauty work",
+      "text": "Rough curl installation and other requests.",
+      "photo": ""
+    }
   ],
-  "gallery": [],
+  "gallery": [
+    {
+      "file": "/assets/uploads/783483.jpg",
+      "title": "Afro"
+    },
+    {
+      "file": "/assets/uploads/793707.jpg",
+      "title": "Buzz Fade"
+    },
+    {
+      "file": "/assets/uploads/760634-1-.jpg",
+      "title": "Braid"
+    },
+    {
+      "file": "/assets/uploads/856599.jpg",
+      "title": "Haircut"
+    },
+    {
+      "file": "/assets/uploads/923329.heic",
+      "title": "Haircut"
+    }
+  ],
   "reviews": [],
-  "social": {"instagram": "", "tiktok": "", "facebook": "", "telegram": ""}
+  "social": {
+    "instagram": "",
+    "tiktok": "",
+    "facebook": "",
+    "telegram": ""
+  }
 }
